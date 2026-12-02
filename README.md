@@ -1,4 +1,5 @@
 # RoopCoopGame
 チーム制作用
 必ず自分のフォルダ内のみで触ってほしいです
+
 アップロードする際は Assets Packages ProjectSetting 以外のファイルをすべて消してからZipにしてアップロードすること
