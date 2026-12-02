@@ -1,2 +1,3 @@
 # RoopCoopGame
 チーム制作用
+アップロードする際は Assets Packages ProjectSetting 以外のファイルをすべて消してからZipにしてアップロードすること
